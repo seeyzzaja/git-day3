@@ -1,0 +1,14 @@
+daftar commit
+f16dd80 (HEAD -> master) filecss
+4dda686 portofolio
+fcabcb6 comit1
+
+jumlah file
+
+html=1
+css=1
+
+daftar file
+1.index.html
+2.project_summary.txt
+3.style.css
